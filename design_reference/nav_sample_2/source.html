@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nav Sample 2: Split Dock + Advisor Orb</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet" />
+  <style>
+    * { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+    .split-glass {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.8) 0%, rgba(255, 255, 255, 0.6) 100%);
+      backdrop-filter: blur(28px) saturate(190%);
+      border: 1px solid rgba(255, 255, 255, 0.78);
+    }
+    .advisor-orb {
+      background: linear-gradient(145deg, #003D87 0%, #0a58ca 55%, #0c9488 100%);
+    }
+  </style>
+</head>
+<body class="m-0 p-0 bg-transparent">
+  <div class="w-[390px] px-4 py-5">
+    <nav aria-label="Split Dock Navigation" class="flex items-center gap-2.5">
+      <div class="flex-1 split-glass rounded-full p-1.5 grid grid-cols-4 gap-1">
+        <button type="button" class="dock-tab is-active min-h-[50px] rounded-full flex flex-col items-center justify-center"><span class="material-symbols-outlined text-[20px]">dashboard</span><span class="text-[10px] font-bold mt-0.5">Home</span></button>
+        <button type="button" class="dock-tab min-h-[50px] rounded-full flex flex-col items-center justify-center text-slate-600"><span class="material-symbols-outlined text-[20px]">school</span><span class="text-[10px] font-semibold mt-0.5">Explore</span></button>
+        <button type="button" class="dock-tab min-h-[50px] rounded-full flex flex-col items-center justify-center text-slate-600"><span class="material-symbols-outlined text-[20px]">description</span><span class="text-[10px] font-semibold mt-0.5">Apps</span></button>
+        <button type="button" class="dock-tab min-h-[50px] rounded-full flex flex-col items-center justify-center text-slate-600"><span class="material-symbols-outlined text-[20px]">person</span><span class="text-[10px] font-semibold mt-0.5">Profile</span></button>
+      </div>
+      <button type="button" class="advisor-orb relative w-[62px] h-[62px] rounded-full flex flex-col items-center justify-center text-white shrink-0"><span class="material-symbols-outlined text-[22px]">chat_bubble</span><span class="text-[9px] font-bold mt-0.5">Chat</span></button>
+    </nav>
+  </div>
+</body>
+</html>

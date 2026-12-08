@@ -1,0 +1,29 @@
+{
+  "configVersion": 2,
+  "packages": [
+    {
+      "name": "ff_overseas_student",
+      "rootUri": "../../../",
+      "packageUri": "lib/",
+      "languageVersion": "3.5"
+    },
+    {
+      "name": "flutter",
+      "rootUri": "flutter/",
+      "packageUri": "lib/",
+      "languageVersion": "3.5"
+    },
+    {
+      "name": "shared_preferences",
+      "rootUri": "shared_preferences/",
+      "packageUri": "lib/",
+      "languageVersion": "3.5"
+    },
+    {
+      "name": "flutter_riverpod",
+      "rootUri": "flutter_riverpod/",
+      "packageUri": "lib/",
+      "languageVersion": "3.5"
+    }
+  ]
+}

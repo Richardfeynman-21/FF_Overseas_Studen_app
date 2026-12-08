@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nav Sample 3: Adaptive Expanding Pill</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .adaptive-dock {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.82) 0%, rgba(255, 255, 255, 0.62) 100%);
+      backdrop-filter: blur(28px) saturate(190%);
+      border: 1px solid rgba(255, 255, 255, 0.8);
+    }
+    .pill-tab.is-active {
+      background: linear-gradient(135deg, #003D87 0%, #0c9488 100%);
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body class="m-0 p-0 bg-transparent">
+  <div class="w-[390px] px-4 py-5">
+    <nav aria-label="Adaptive Expanding Pill Navigation" class="adaptive-dock rounded-full p-2 flex items-center justify-between gap-1">
+      <button type="button" class="pill-tab is-active h-11 rounded-full flex items-center justify-center px-4"><span>Home</span></button>
+      <button type="button" class="pill-tab h-11 w-11 rounded-full flex items-center justify-center"><span>Explore</span></button>
+      <button type="button" class="pill-tab h-11 w-11 rounded-full flex items-center justify-center"><span>Apps</span></button>
+      <button type="button" class="pill-tab h-11 w-11 rounded-full flex items-center justify-center"><span>Chat</span></button>
+      <button type="button" class="pill-tab h-11 w-11 rounded-full flex items-center justify-center"><span>Profile</span></button>
+    </nav>
+  </div>
+</body>
+</html>
