@@ -87,3 +87,7 @@ venv/
 
 ### Agent / Local Tooling ###
 .agents/
+
+### Generated Docs / PDFs ###
+FF_Overseas_Flutter_Architecture_and_Guide.pdf
+
